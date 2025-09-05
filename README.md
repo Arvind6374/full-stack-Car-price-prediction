@@ -34,5 +34,5 @@ A comprehensive web application that predicts car prices using machine learning 
 ### Backend Setup
 
 1. Navigate to the backend directory:
-   ```bash
-   cd backend
+    ```bash
+    cd backend
