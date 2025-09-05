@@ -1,0 +1,192 @@
+{
+  "companies": [
+    "Audi",
+    "BMW",
+    "Chevrolet",
+    "Datsun",
+    "Fiat",
+    "Ford",
+    "Force",
+    "Honda",
+    "Hyundai",
+    "Jaguar",
+    "Jeep",
+    "Land",
+    "Maruti",
+    "Mahindra",
+    "Mercedes",
+    "Mini",
+    "Mitsubishi",
+    "Nissan",
+    "Renault",
+    "Skoda",
+    "Tata",
+    "Toyota",
+    "Volkswagen",
+    "Volvo"
+  ],
+  "car_models": {
+    "Audi": [
+      "A8",
+      "A4",
+      "Q7",
+      "Q3",
+      "A6"
+    ],
+    "BMW": [
+      "3 Series",
+      "7 Series",
+      "5 Series",
+      "X1"
+    ],
+    "Chevrolet": [
+      "Spark",
+      "Beat",
+      "Enjoy",
+      "Tavera",
+      "Cruze"
+    ],
+    "Datsun": [
+      "Redi GO",
+      "GO"
+    ],
+    "Fiat": [
+      "Punto",
+      "Petra"
+    ],
+    "Ford": [
+      "EcoSport",
+      "Figo",
+      "Fiesta",
+      "Ikon"
+    ],
+    "Force": [
+      "Motors Force"
+    ],
+    "Honda": [
+      "City",
+      "Amaze",
+      "Brio",
+      "Jazz",
+      "Mobilio",
+      "Accord",
+      "WR-V"
+    ],
+    "Hyundai": [
+      "Santro Xing",
+      "Grand i10",
+      "i20",
+      "Eon",
+      "Verna",
+      "Creta",
+      "Elantra",
+      "Accent",
+      "Getz",
+      "Sonata",
+      "Xcent"
+    ],
+    "Jaguar": [
+      "XE",
+      "XF"
+    ],
+    "Jeep": [
+      "Wrangler"
+    ],
+    "Land": [
+      "Rover Freelander"
+    ],
+    "Maruti": [
+      "Alto",
+      "Swift",
+      "Wagon",
+      "Dzire",
+      "Ertiga",
+      "SX4",
+      "Esteem",
+      "Ritz",
+      "Zen",
+      "Ciaz",
+      "Baleno",
+      "Eeco",
+      "Versa",
+      "800",
+      "Omni"
+    ],
+    "Mahindra": [
+      "Jeep",
+      "Scorpio",
+      "Bolero",
+      "XUV500",
+      "Quanto",
+      "Xylo",
+      "Thar",
+      "KUV100",
+      "Logan"
+    ],
+    "Mercedes": [
+      "Benz",
+      "GLA",
+      "C",
+      "A"
+    ],
+    "Mini": [
+      "Cooper S"
+    ],
+    "Mitsubishi": [
+      "Pajero Sport",
+      "Lancer"
+    ],
+    "Nissan": [
+      "Micra",
+      "Sunny",
+      "Terrano",
+      "X Trail"
+    ],
+    "Renault": [
+      "Duster",
+      "Kwid",
+      "Lodgy",
+      "Scala"
+    ],
+    "Skoda": [
+      "Fabia",
+      "Rapid",
+      "Laura",
+      "Superb",
+      "Octavia",
+      "Yeti"
+    ],
+    "Tata": [
+      "Indigo",
+      "Nano",
+      "Sumo",
+      "Manza",
+      "Zest",
+      "Indica",
+      "Aria",
+      "Venture",
+      "Tiago",
+      "Tigor"
+    ],
+    "Toyota": [
+      "Innova",
+      "Corolla",
+      "Etios",
+      "Fortuner"
+    ],
+    "Volkswagen": [
+      "Polo",
+      "Vento",
+      "Jetta",
+      "Passat"
+    ],
+    "Volvo": [
+      "S80"
+    ]
+  },
+  "fuel_types": [
+    "Petrol",
+    "Diesel",
+    "LPG"
+  ]
+}
